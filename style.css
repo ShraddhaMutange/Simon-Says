@@ -1,0 +1,97 @@
+body {
+    background-color: #ebf4f5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+.game-container {
+    background-color: #b5c6e0;
+    padding: 1.875rem; /*30px*/
+    border-radius: 3.125rem;
+    text-align: center;
+    border: 1px solid rgb(27, 12, 73, 0.2);
+    box-shadow: 0 8px 32px rgba(27, 12, 73, 0.2);
+}
+
+h1 {
+    color: #233d4d;
+    margin-bottom: 20px;
+    font-size: 2.5em;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    max-width: 25rem;
+    margin: 30px auto;
+}
+
+.simonBtn {
+    width: 150px;
+    height: 150px;
+    border: 2px solid #333;
+    border-radius: 15%;
+    position: relative;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.simonBtn:hover {
+    transform: scale(1.05);
+}
+
+.simonBtn.red {
+    background-color: #d90429;
+}
+
+.simonBtn.blue {
+    background-color: #03045e;
+}
+
+.simonBtn.green {
+    background-color: #245501;
+}
+
+.simonBtn.yellow {
+    background-color: #ffb703;
+}
+
+.controls {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.start-btn {
+    background: linear-gradient(45deg, #00b894, #00cec9);
+    color: white;
+    border: none;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin: 0 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.start-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.flash {
+    opacity: 0.2;
+    transform: scale(1.1);
+    transition: all 0.2s;
+}
+
